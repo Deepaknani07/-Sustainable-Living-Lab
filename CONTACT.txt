@@ -1,0 +1,5 @@
+Full Name: <YOUR_FULL_NAME>
+Email: <YOUR_EMAIL>
+Phone: <YOUR_PHONE_NUMBER>
+GitHub: <YOUR_GITHUB_PROFILE_LINK>
+Most Challenging Part: Designing and enforcing dual-token authentication for Monitoring Officer while keeping role-based access checks clean across all endpoints.
